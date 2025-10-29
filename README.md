@@ -6,10 +6,10 @@
 
 |항목|일반 파인튜닝|LoRA 파인튜닝|
 |---:|---:|---:|
-|Validation Accuracy|--|--|
-|Training Time|--|--|
-|GPU 메모리 사용량|--|--|
-|모델 저장 용량|--|--|
+|Validation Accuracy|-0.87-|-0.85-|
+|Training Time|-515-|-446-|
+|GPU 메모리 사용량|-2.40 GB-|-4.23 GB-|
+|모델 저장 용량|-4.13 GB-|-78.59 MB-|
 |etc|
 
 ### 예시 
@@ -32,6 +32,16 @@
 ├── terminal.ipynb
 ├── lora.ipynb
 ├── README.md
+├── hub2vu
+  ├──1download.py
+  ├──2setting.py
+  ├──3data.py
+  ├──4util.py
+  ├──5fine-Tuning.py
+  ├──6Lora.py
+  ├──7compare.py
+  ├──main.py
+  ├──train_compare.ipynb
 ```
 
 ### 커밋 컨벤션
